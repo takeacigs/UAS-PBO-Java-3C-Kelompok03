@@ -18,7 +18,7 @@
    - NPM: 2510631250030
 
 3. **Fathih Askar Mubina**
-   - NPM: 2510631250024
+   - NPM: 2510631250060
 
 ## 2. Deskripsi Aplikasi
 
